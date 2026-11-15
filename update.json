@@ -1,21 +1,31 @@
 {
-  "min_build_code": 78,
-  "latest_version": "2.2.16",
+  "min_build_code": 79,
+  "latest_version": "2.2.17",
   "store_url": "https://play.google.com/store/apps/details?id=com.moirc.app",
   "release_notes": {
     "tr-TR": [
-      "🔁 **/hop Komutu Kanal Odaklaması ve Admin Kanal Merkezi Desteği:** /hop komutu uygulandığında artık status penceresi yerine ilgili kanala odaklanılır; sunucu Admin/IRCop yetkisine sahip kullanıcılar Kanal Merkezi'ndeki tüm işlevleri her kanalda kullanabilir.",
-      "🔄 **Uygulamalar Arası Geçişte Kesintisiz Sohbet:** WhatsApp veya Facebook gibi uygulamalara geçip geri döndüğünüzde oturumların sıfırlanması ve giriş ekranına düşme sorunu kalıcı olarak giderildi.",
-      "🧩 **Gelişmiş mIRC Script, Dialog ve Menü Uyumu:** Özel mesaj kabul/reddet pencereleri dahil masaüstü mIRC için yazılmış dialog, grup ve menü scriptleri artık uygulamada birebir çalışır.",
-      "✨ **Şekilli ve Renkli Özel Nickler Daha Belirgin:** Geveze.org sunucusundaki özel tasarımlı ve renkli rumuzlar artık kanal mesajlarında daha dolgun, net ve okunaklı görünür.",
-      "🛡️ **Yeniden Bağlantıda Kesintisiz Nick Kurtarma ve Oper Girişi:** Bağlantı kopup yeniden bağlandığında yedek rumuzda takılı kalma sorunu giderildi; asıl rumuzunuz otomatik geri alınır."
+      "⏳ **Ücretsiz Sürümde 4 Saat Arka Plan Süresi:** Ücretsiz sürümde arka planda bağlı kalma süresi 2 saatten 4 saate çıkarıldı.",
+      "🎨 **Androirc Görünümü Teması:** Ayarlar > Tema seçeneklerine göz yormayan sade Androirc Görünümü (turkuaz üst bar, düz beyaz ikonlar, (@Nick) biçimi ve orijinal yetki renkleri) eklendi.",
+      "👆 **Daha Akıcı Sekme Kaydırma (Swipe) & Yanlış Dokunuş Koruması:** Kanallar ve özel pencereler arasında sağa/sola kaydırarak geçiş hassasiyeti artırıldı; ufak dokunuşlarda ve sohbeti yukarı/aşağı okurken yanlışlıkla sekme değişmesini önleyen akıllı açı/mesafe koruması eklendi.",
+      "📊 **Ayarlanabilir Kanal Mesaj Limiti (500 – 10.000):** Kanal ve pencerelerde tutulacak mesaj sayısı artık Ayarlar üzerinden 10.000 satıra kadar artırılabilir; yüksek mesaj sayılarında kasma ve donma önlendi.",
+      "🔍 **Whois Bildirimi (@Whois & @ADMIN) ve Script Uyumluluğu:** Whois çekildiğinde bildirim artık hem @Whois hem @ADMIN penceresinde görünür; ircforumlari.com desteği ve on *:snotice:* script uyumluluğu eklendi.",
+      "🔔 **Notify & Seslenme Satırlarından Tek Tıkla Pencere Açma:** Çoklu sunucuda Notify bildirimlerine [SUNUCU] etiketi eklendi; [SESLENME], [SUNUCU] veya Notify satırlarına tıkladığınızda doğrudan ilgili sunucudaki kanal/özel pencere açılır.",
+      "🔤 **Türkçe Karakter ve Üst Bar İyileştirmesi:** Sunucu karşılama (MOTD) mesajlarındaki Türkçe karakter bozulmaları ve üst bar buton açıklamalarının kendi kendine açılması sorunu giderildi.",
+      "📻 **Kesintisiz Radyo ve Güncel Yayın Linkleri:** TRSohbet, Geveze, Bizimmekan ve Zurna radyo adresleri güncellendi; bildirim geldiğinde radyo sesinin kesilmesi önlendi.",
+      "🧩 **Tam mIRC Identifier Uyumluluğu ($chan, $nick, $fulldate vb.):** $chan(1), $nick(#,1,aohvr), $fulldate, $adate, $asctime, $bytes ve diğer tüm mIRC identifier'ları masaüstü mIRC ile birebir aynı şekilde çalışır.",
+      "📋 **Destek Hattı Mesaj Kopyalama:** Destek hattındaki mesajlarda metin seçerek veya kopyala simgesine dokunarak kopyalama özelliği aktif edildi."
     ],
     "en-US": [
-      "🔁 **/hop Channel Focus & Admin Channel Central Support:** Running /hop now keeps focus on the hopped channel instead of dropping to Status, and server Admin/IRCop users can manage all Channel Central settings across every channel.",
-      "🔄 **Seamless App Switching:** Fixed an issue where switching to apps like WhatsApp or Facebook and returning could reset active sessions back to the login screen.",
-      "🧩 **Enhanced mIRC Script, Dialog & Menu Compatibility:** Desktop mIRC scripts using custom dialogs, groups, and menus (including PM accept/decline prompts) now work seamlessly.",
-      "✨ **Clearer & Larger Styled Nicks in Channels:** Custom-styled and colored nicknames on Geveze.org now appear bolder, sharper, and slightly larger inside channel messages.",
-      "🛡️ **Seamless Nick Recovery & Keep-Nick Oper Login:** Fixed getting stuck on fallback nicks during reconnects; your primary nick is automatically recovered and identified."
+      "⏳ **4-Hour Free Background Duration:** Increased free background connection time from 2 hours to 4 hours.",
+      "🎨 **Androirc View Theme:** Added a clean, eye-friendly Androirc View theme option in Settings with teal bars, flat white icons, (@Nick) formatting, and classic role colors.",
+      "👆 **Smoother Tab Swipe & Accidental Touch Protection:** Improved left/right swipe sensitivity between channels and private windows while preventing accidental switches on small taps or vertical scrolling.",
+      "📊 **Configurable Channel Message Limit (500 – 10,000):** You can now increase the message limit up to 10,000 lines per window in Settings with smooth, lag-free scrolling.",
+      "🔍 **Whois Notice (@Whois & @ADMIN) & Script Compatibility:** Whois notices now appear in both @Whois and @ADMIN windows, with full ircforumlari.com support and on *:snotice:* script compatibility.",
+      "🔔 **One-Tap Navigation from Notify & Mention Alerts:** Multi-server Notify messages now include a [SERVER] tag, and tapping any Notify or [MENTION] line opens the user's private window or channel on that server.",
+      "🔤 **Turkish Character & Top Bar Fixes:** Fixed Turkish UTF-8 character display in server MOTD messages and prevented top bar tooltips from appearing on their own.",
+      "📻 **Uninterrupted Radio & Updated Stream Links:** Updated default radio URLs for TRSohbet, Geveze, Bizimmekan, and Zurna, and prevented notifications from interrupting radio playback.",
+      "🧩 **Full mIRC Identifier Compatibility ($chan, $nick, $fulldate, etc.):** $chan(1), $nick(#,1,aohvr), $fulldate, $adate, $asctime, $bytes and all standard mIRC identifiers now work identically to desktop mIRC.",
+      "📋 **Support Chat Message Copying:** Enabled text selection and one-tap message copying in the Support Chat screen."
     ]
   }
 }
