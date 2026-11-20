@@ -1,31 +1,25 @@
 {
-  "min_build_code": 79,
-  "latest_version": "2.2.17",
+  "min_build_code": 80,
+  "latest_version": "2.2.18",
   "store_url": "https://play.google.com/store/apps/details?id=com.moirc.app",
   "release_notes": {
     "tr-TR": [
-      "⏳ **Ücretsiz Sürümde 4 Saat Arka Plan Süresi:** Ücretsiz sürümde arka planda bağlı kalma süresi 2 saatten 4 saate çıkarıldı.",
-      "🎨 **Androirc Görünümü Teması:** Ayarlar > Tema seçeneklerine göz yormayan sade Androirc Görünümü (turkuaz üst bar, düz beyaz ikonlar, (@Nick) biçimi ve orijinal yetki renkleri) eklendi.",
-      "👆 **Daha Akıcı Sekme Kaydırma (Swipe) & Yanlış Dokunuş Koruması:** Kanallar ve özel pencereler arasında sağa/sola kaydırarak geçiş hassasiyeti artırıldı; ufak dokunuşlarda ve sohbeti yukarı/aşağı okurken yanlışlıkla sekme değişmesini önleyen akıllı açı/mesafe koruması eklendi.",
-      "📊 **Ayarlanabilir Kanal Mesaj Limiti (500 – 10.000):** Kanal ve pencerelerde tutulacak mesaj sayısı artık Ayarlar üzerinden 10.000 satıra kadar artırılabilir; yüksek mesaj sayılarında kasma ve donma önlendi.",
-      "🔍 **Whois Bildirimi (@Whois & @ADMIN) ve Script Uyumluluğu:** Whois çekildiğinde bildirim artık hem @Whois hem @ADMIN penceresinde görünür; ircforumlari.com desteği ve on *:snotice:* script uyumluluğu eklendi.",
-      "🔔 **Notify & Seslenme Satırlarından Tek Tıkla Pencere Açma:** Çoklu sunucuda Notify bildirimlerine [SUNUCU] etiketi eklendi; [SESLENME], [SUNUCU] veya Notify satırlarına tıkladığınızda doğrudan ilgili sunucudaki kanal/özel pencere açılır.",
-      "🔤 **Türkçe Karakter ve Üst Bar İyileştirmesi:** Sunucu karşılama (MOTD) mesajlarındaki Türkçe karakter bozulmaları ve üst bar buton açıklamalarının kendi kendine açılması sorunu giderildi.",
-      "📻 **Kesintisiz Radyo ve Güncel Yayın Linkleri:** TRSohbet, Geveze, Bizimmekan ve Zurna radyo adresleri güncellendi; bildirim geldiğinde radyo sesinin kesilmesi önlendi.",
-      "🧩 **Tam mIRC Identifier Uyumluluğu ($chan, $nick, $fulldate vb.):** $chan(1), $nick(#,1,aohvr), $fulldate, $adate, $asctime, $bytes ve diğer tüm mIRC identifier'ları masaüstü mIRC ile birebir aynı şekilde çalışır.",
-      "📋 **Destek Hattı Mesaj Kopyalama:** Destek hattındaki mesajlarda metin seçerek veya kopyala simgesine dokunarak kopyalama özelliği aktif edildi."
+      "📶 **Kesintisiz Mobil Veri ↔ Wi-Fi Ağ Geçişi:** Wi-Fi ve Mobil Veri arasındaki geçişlerde bağlantı kopmalarını önleyen akıllı ağ geçişi (handover), hızlı yeniden bağlanma ve açık kanalları otomatik koruma mekanizması eklendi.",
+      "🔤 **Türkçe Karakterli Kanallarda (#hiÇ) Tam Uyum:** #hiÇ, #TÜRKİYE gibi Türkçe büyük/küçük harf içeren kanallarda /hop, /part, sekme kapatma, /amsg ve /ame işlemlerinde yaşanan kanal adı değişimi ve kanaldan çıkamama sorunları kökten çözüldü.",
+      "👑 **Ücretsiz Deneme Süresi Önceliği:** Devam eden ücretsiz deneme süreniz varken Standart veya Gold paket alsanız bile deneme süreniz bitene kadar tüm Premium özellikler açık kalır.",
+      "📡 **CTCP FINGER Desteği & Aktif Pencere Gösterimi:** /ctcp <nick> FINGER, VERSION ve PING komutlarının çıktıları artık mIRC formatında hem Status hem de aktif pencerede görünür.",
+      "🔔 **Göz Yormayan Seslenme Vurgusu & Hızlı Muafiyet:** Kanalda adınız geçtiğinde satırın solunda kırmızı vurgu şeridi gösterilir; kullanıcı menüsünden bot veya kanalları tek dokunuşla seslenme muaflarına ekleyebilirsiniz.",
+      "🎨 **Androirc Görünümü İyileştirmeleri & Away Yanıtları:** Androirc temasında kanal sekme isimleri orijinal büyük/küçük harfleriyle (#Radyo, #hiÇ) görünür, Giriş/Çıkış/Nick renk ayarları korunur ve Away yanıtlarında kişinin nick'i (<Nick> » Away: ...) gösterilir.",
+      "💬 **mSL Özel Mesaj Onay Diyaloğu (on ^*:OPEN:?:* & /dialog) Tam Uyumu:** Özel mesaj geldiğinde çalışan on ^*:OPEN:?:*:, haltdef, $1- ilk mesaj aktarımı, /query, /echo -t ve kompakt mIRC diyalog pencereleri masaüstü mIRC ile birebir uyumlu hale getirildi."
     ],
     "en-US": [
-      "⏳ **4-Hour Free Background Duration:** Increased free background connection time from 2 hours to 4 hours.",
-      "🎨 **Androirc View Theme:** Added a clean, eye-friendly Androirc View theme option in Settings with teal bars, flat white icons, (@Nick) formatting, and classic role colors.",
-      "👆 **Smoother Tab Swipe & Accidental Touch Protection:** Improved left/right swipe sensitivity between channels and private windows while preventing accidental switches on small taps or vertical scrolling.",
-      "📊 **Configurable Channel Message Limit (500 – 10,000):** You can now increase the message limit up to 10,000 lines per window in Settings with smooth, lag-free scrolling.",
-      "🔍 **Whois Notice (@Whois & @ADMIN) & Script Compatibility:** Whois notices now appear in both @Whois and @ADMIN windows, with full ircforumlari.com support and on *:snotice:* script compatibility.",
-      "🔔 **One-Tap Navigation from Notify & Mention Alerts:** Multi-server Notify messages now include a [SERVER] tag, and tapping any Notify or [MENTION] line opens the user's private window or channel on that server.",
-      "🔤 **Turkish Character & Top Bar Fixes:** Fixed Turkish UTF-8 character display in server MOTD messages and prevented top bar tooltips from appearing on their own.",
-      "📻 **Uninterrupted Radio & Updated Stream Links:** Updated default radio URLs for TRSohbet, Geveze, Bizimmekan, and Zurna, and prevented notifications from interrupting radio playback.",
-      "🧩 **Full mIRC Identifier Compatibility ($chan, $nick, $fulldate, etc.):** $chan(1), $nick(#,1,aohvr), $fulldate, $adate, $asctime, $bytes and all standard mIRC identifiers now work identically to desktop mIRC.",
-      "📋 **Support Chat Message Copying:** Enabled text selection and one-tap message copying in the Support Chat screen."
+      "📶 **Seamless Mobile Data ↔ Wi-Fi Handover:** Smart network handover detection, fast multi-step reconnection, and automatic channel preservation when switching between Wi-Fi and Mobile Data.",
+      "🔤 **Full Turkish Channel Character Support (#hiÇ):** Completely resolved channel casing issues in /hop, /part, tab closing, /amsg, and /ame for channels containing uppercase Turkish characters (#hiÇ, #TÜRKİYE).",
+      "👑 **Free Trial Priority:** Your active free trial period now takes priority even if you subscribe to a Standard or Gold plan, keeping all Premium features unlocked until your trial ends.",
+      "📡 **CTCP FINGER Support & Active Window Output:** /ctcp <nick> FINGER, VERSION, and PING replies now appear in mIRC format in both Status and the active window.",
+      "🔔 **Clean Mention Highlight & Quick Exemption:** Channel mentions are marked with a clean left accent bar, and you can quickly add bots or channels to Mention Exempts from the user menu.",
+      "🎨 **Androirc View Enhancements & Away Nick:** Channel tab names now preserve their original casing (#Radyo, #hiÇ) and custom event colors in Androirc View, and Away replies include the sender's nick (<Nick> » Away: ...).",
+      "💬 **mSL Private Message Approval Dialog (on ^*:OPEN:?:* & /dialog) Compatibility:** Full desktop mIRC compatibility for on ^*:OPEN:?:*:, haltdef, $1- initial message text, /query, /echo -t, and compact mIRC dialog windows."
     ]
   }
 }
