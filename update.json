@@ -1,25 +1,23 @@
 {
-  "min_build_code": 80,
-  "latest_version": "2.2.18",
+  "min_build_code": 81,
+  "latest_version": "2.2.19",
   "store_url": "https://play.google.com/store/apps/details?id=com.moirc.app",
   "release_notes": {
     "tr-TR": [
-      "📶 **Kesintisiz Mobil Veri ↔ Wi-Fi Ağ Geçişi:** Wi-Fi ve Mobil Veri arasındaki geçişlerde bağlantı kopmalarını önleyen akıllı ağ geçişi (handover), hızlı yeniden bağlanma ve açık kanalları otomatik koruma mekanizması eklendi.",
-      "🔤 **Türkçe Karakterli Kanallarda (#hiÇ) Tam Uyum:** #hiÇ, #TÜRKİYE gibi Türkçe büyük/küçük harf içeren kanallarda /hop, /part, sekme kapatma, /amsg ve /ame işlemlerinde yaşanan kanal adı değişimi ve kanaldan çıkamama sorunları kökten çözüldü.",
-      "👑 **Ücretsiz Deneme Süresi Önceliği:** Devam eden ücretsiz deneme süreniz varken Standart veya Gold paket alsanız bile deneme süreniz bitene kadar tüm Premium özellikler açık kalır.",
-      "📡 **CTCP FINGER Desteği & Aktif Pencere Gösterimi:** /ctcp <nick> FINGER, VERSION ve PING komutlarının çıktıları artık mIRC formatında hem Status hem de aktif pencerede görünür.",
-      "🔔 **Göz Yormayan Seslenme Vurgusu & Hızlı Muafiyet:** Kanalda adınız geçtiğinde satırın solunda kırmızı vurgu şeridi gösterilir; kullanıcı menüsünden bot veya kanalları tek dokunuşla seslenme muaflarına ekleyebilirsiniz.",
-      "🎨 **Androirc Görünümü İyileştirmeleri & Away Yanıtları:** Androirc temasında kanal sekme isimleri orijinal büyük/küçük harfleriyle (#Radyo, #hiÇ) görünür, Giriş/Çıkış/Nick renk ayarları korunur ve Away yanıtlarında kişinin nick'i (<Nick> » Away: ...) gösterilir.",
-      "💬 **mSL Özel Mesaj Onay Diyaloğu (on ^*:OPEN:?:* & /dialog) Tam Uyumu:** Özel mesaj geldiğinde çalışan on ^*:OPEN:?:*:, haltdef, $1- ilk mesaj aktarımı, /query, /echo -t ve kompakt mIRC diyalog pencereleri masaüstü mIRC ile birebir uyumlu hale getirildi."
+      "⚡ **Güncelleme Sonrası Anında Giriş ve Sıfır Donma İyileştirmesi:** Mevcut kurulum üzerine güncelleme yapıldığında verileri silmeden anında bağlanma sağlandı; ayrıca açılışta, yoğun sohbet akışında ve büyük geçmiş (log) kayıtlarını açarken oluşabilen kilitlenme/donma sorunları kökten giderildi.",
+      "🛡️ **Arka Plan ve Bildirim Geçişi Bağlantı Koruması:** Uygulama arka plana düştüğünde veya üstten gelen bildirimlere (WhatsApp, SMS, sosyal medya vb.) geçiş yapıp geri dönüldüğünde sunucu bağlantısının kopmasını engelleyen çok katmanlı koruma eklendi.",
+      "📌 **Sürekli Aktif Topic Hafızası ve Sağ Kenar Kullanıcı Listesi Hareketi:** Uygulamayı kaydırıp kapattıktan sonra geri döndüğünüzde kanal başlıkları (Topic) otomatik geri yüklenir; ayrıca ekranın en sağından sola hafifçe kaydırarak kullanıcı listesini anında açabilirsiniz ve sağdaki hızlı butonlar daha zarif/şeffaf hale getirildi.",
+      "📡 **Kesintisiz Wi-Fi ↔ Mobil Veri Geçişi:** Wi-Fi ile Mobil Veri arasındaki ağ değişimlerinde bağlantının kopmaması, açık kanal ve özel pencerelerin sıfırlanmadan kesintisiz devam etmesi sağlandı.",
+      "🔋 **Tüm Kullanıcılar İçin Pil Kısıtlaması Koruması:** Ayarlar > Sunucular bölümüne arka planda bağlantının telefon tarafından uyutulmasını önleyen tek dokunuşlu Pil Kısıtlaması Koruması kartı eklendi.",
+      "🚪 **Üst Bar (TopBar) Hızlı Çıkış ve Sunucu Giriş Uyumluluğu:** Üst barın en sağına tüm bağlı sunuculara otomatik /QUIT gönderen Çıkış butonu eklendi ve UnrealIRCd sunucularındaki giriş uyumluluğu iyileştirildi."
     ],
     "en-US": [
-      "📶 **Seamless Mobile Data ↔ Wi-Fi Handover:** Smart network handover detection, fast multi-step reconnection, and automatic channel preservation when switching between Wi-Fi and Mobile Data.",
-      "🔤 **Full Turkish Channel Character Support (#hiÇ):** Completely resolved channel casing issues in /hop, /part, tab closing, /amsg, and /ame for channels containing uppercase Turkish characters (#hiÇ, #TÜRKİYE).",
-      "👑 **Free Trial Priority:** Your active free trial period now takes priority even if you subscribe to a Standard or Gold plan, keeping all Premium features unlocked until your trial ends.",
-      "📡 **CTCP FINGER Support & Active Window Output:** /ctcp <nick> FINGER, VERSION, and PING replies now appear in mIRC format in both Status and the active window.",
-      "🔔 **Clean Mention Highlight & Quick Exemption:** Channel mentions are marked with a clean left accent bar, and you can quickly add bots or channels to Mention Exempts from the user menu.",
-      "🎨 **Androirc View Enhancements & Away Nick:** Channel tab names now preserve their original casing (#Radyo, #hiÇ) and custom event colors in Androirc View, and Away replies include the sender's nick (<Nick> » Away: ...).",
-      "💬 **mSL Private Message Approval Dialog (on ^*:OPEN:?:* & /dialog) Compatibility:** Full desktop mIRC compatibility for on ^*:OPEN:?:*:, haltdef, $1- initial message text, /query, /echo -t, and compact mIRC dialog windows."
+      "⚡ **Instant Post-Update Login & Freeze Elimination:** Fixed first-launch connection stalls after app updates without clearing data, and eliminated UI freezes during startup, heavy chat traffic, and large log viewing.",
+      "🛡️ **Background & Notification-Switch Connection Protection:** Multi-layered keepalive keeps your IRC session alive when moving to the background or tapping incoming notifications (WhatsApp, SMS, social apps).",
+      "📌 **Persistent Channel Topics & Right-Edge User List Swipe:** Channel topics restore automatically upon reopen; swipe lightly left from the right edge to open the user list, paired with sleeker, more transparent side buttons.",
+      "📡 **Seamless Wi-Fi ↔ Mobile Data Handover:** Switching between Wi-Fi and Mobile Data now keeps your IRC session, open channels, and private windows active without interruption.",
+      "🔋 **Battery Restriction Protection for All Users:** Added a one-tap Battery Protection status card under Settings > Servers to prevent aggressive OS power savers from dropping connections.",
+      "🚪 **TopBar Quick Exit & Server Login Compatibility:** Added a quick Exit button on the TopBar with automatic /QUIT and resolved login security blocks on UnrealIRCd networks."
     ]
   }
 }
