@@ -1,39 +1,25 @@
 {
-  "min_build_code": 82,
-  "latest_version": "2.2.20",
+  "min_build_code": 84,
+  "latest_version": "2.2.21",
   "store_url": "https://play.google.com/store/apps/details?id=com.moirc.app",
   "release_notes": {
     "tr-TR": [
-      "🔧 **Seslenme Muafı Eşleştirme:** Muaf listeye eklediğiniz Türkçe harfli nick (`hiÇ`) artık gelen mesajlarda da doğru eşleşiyor; muaf kişiden gelen mesaj seslenme sayılmıyor.",
-      "🅰️ **Seslenme Muaflarında Büyük/Küçük Harf Koruması:** Seslenme muafı olarak eklediğiniz nickler artık yazdığınız gibi saklanır; \"hiÇ\" olarak eklediğiniz nick \"hiç\" olarak değiştirilmiyor. Muafiyet yalnızca gerçekten o nicke uygulanır, benzer yazımlı başka nicklere bulaşmaz.",
-      "🎛️ **Üst Bar Butonlarına Boyut, Saydamlık ve Gizleme:** Mesaj ekranının sağındaki kısayol butonları için hazırlanan sistem artık üst bardaki butonlarda da geçerli. Ayarlar → Görünüm → \"Üst Bar Butonları\" satırından boyut (26–52 px), dolgunluk ve 11 butonu tek tek gösterme/gizleme yapabilirsiniz. Üst bar butonlarının gövdesi ve simgesi artık seçilen boyuta göre birlikte ölçeklenir.",
-      "📖 **Bilgi Ekranı Komple Yenilendi:** Bilgi ekranı uygulamanın güncel hâline göre baştan düzenlendi; Türkçe karakter desteği, buton özelleştirme ve güvenlik/ağ geçişi bölümleri eklendi, tekrar eden bölümler birleştirildi.",
-      "❓ **Yardım Ekranına Eksik Tanımlamalar:** IRC Script Pro - Yardım ekranına 8 olay (SNOTICE, TOPIC, BAN/UNBAN, INVITE, OPEN/CLOSE, CONNECT/DISCONNECT/ERROR, START, EXIT), 5 tanımlayıcı grubu ve 5 komut grubu detaylı açıklama ve kopyalanabilir örneklerle eklendi.",
-      "🔁 **Başka Şifreli Nicke Geçişte Şifre Penceresi Düzeltildi:** Kayıtlı nick ile otomatik identify olduktan sonra başka bir şifreli nicke geçtiğinizde NickServ'in \"1 dakika içinde değiştirmezseniz...\" uyarısına rağmen şifre penceresi açılmıyordu; artık açılıyor ve önceki nickin şifresi yeni nicke gönderilmiyor. Ayrıca şifre hâlâ tek kez gönderilir.",
-      "🔐 **NickServ Şifresi Artık Tek Kez Gönderiliyor:** Girişte şifrenin iki kez girilmesi (ve \"Şifre kabul edildi\" satırının iki kez görünmesi) sorunu kökten giderildi; arka planda veya ön planda şifre yalnızca bir kez gönderilir.",
-      "🅰️ **AMSG Muaf Listesinde Büyük/Küçük Harf Koruması:** Muaf kanallar artık yazdığınız gibi saklanır; #hiÇ ile #hiç ve #TÜRKİYE ile #türkiye ayrı kanal kabul edilip doğru kanala uygulanır.",
-      "🔤 **Kusursuz Türkçe Karakter Desteği ve Giriş Uyarısı Düzeltmesi:** Tüm IRC sunucularında (kanal, özel mesaj ve bildirimlerde) Türkçe harflerin soru işareti görünmesi sorunu ile girişte çıkan yanıltıcı bağlantı koptu uyarısı kökten giderildi.",
-      "🎛️ **Özelleştirilebilir Sağ Hızlı Butonlar (Boyut, Saydamlık ve Gizle):** Sağdaki hızlı işlem butonlarından herhangi birine basılı tutarak (veya Ayarlar > Görünüm menüsünden) buton boyutunu büyütebilir/küçültebilir, saydamlığını ayarlayabilir ya da butonları tek tek veya tamamen gizleyebilirsiniz.",
-      "📻 **Kesintisiz Radyo ve Telefon Aramasında Otomatik Sessize Alma:** Radyo çalarken telefon araması geldiğinde ses tamamen kısılır, bildirim veya diğer seslerde otomatik azaltılır ve görüşme bitince kaldığı yerden devam eder; ayrıca radyonun kendi kendine kapanması sorunu giderildi.",
-      "📜 **Gelişmiş mIRC Remote Script (mSL) Uyumluluğu:** Masaüstü mIRC için yazılan gelişmiş takip ve yönetim scriptlerinin (regex yakalama grupları, süreli değişkenler ve özel @pencereler dahil) tam uyumlu çalışması sağlandı.",
-      "🛡️ **Aynı Rumuzla İki Cihaz Uyarısı (Kopma Döngüsü Bitti):** Aynı rumuzla başka bir cihazdan girildiğinde iki oturumun birbirini sürekli düşürmesi engellendi; uygulama durumu sade bir dille açıklıyor.",
-      "🌐 **Anlaşılır Sunucu Durumu ve Bağlantı Bilgilendirmeleri:** Karşı IRC sunucusu yanıt vermediğinde veya bakımda olduğunda karmaşık teknik hata kodları yerine, sorunun uygulamadan değil karşı sunucudan kaynaklandığını net belirten anlaşılır mesajlar eklendi. Ayrıca Türkçe kanal adlarına (örn. #radyoyönetim) gönderilen otomatik mesajlarda görülen \"kanal bulunmuyor\" hatası giderildi."
+      "👤 **TRSohbet Profil ve Avatar:** TRSohbet profilleri, avatarları ve şekilli nickleri uygulamada görüntülenir. Profilde aşağı kaydırarak beğeni düğmelerine ulaşabilirsiniz.",
+      "**Numaralı Zamanlayıcılar:** /timer1 ve /timer3 gibi komutlar artık doğru gecikmeyle çalışır ve etkin zamanlayıcılar listesinde görünür.",
+      "**Kanal Listesi:** Kanallar kullanıcı sayısına göre ayrı satırlarda görünür. Arama yapabilir, sıralamayı değiştirebilir ve gösterilen alanları seçebilirsiniz. Kanal konuları renkli biçimleriyle görünür.",
+      "💾 **Yeniden Başlatmadan Geri Yükleme:** Yedekler sohbet loglarını da içerir; geri yükleme için uygulamayı yeniden başlatmak gerekmez.",
+      "🔁 **CTCP VERSION Düzeltildi:** VERSION sorguları artık normal mesaj olarak görünmez ve doğru yanıtı alır.",
+      "🔔 **Özel Mesaj Rozeti Düzeltildi:** Rozet yalnızca listede açılabilen okunmamış özel pencereleri sayar.",
+      "🔐 **OPER Şifre Kodlaması:** Türkçe karakterli şifreler için sunucuya uygun UTF-8 veya Windows-1254 seçilebilir."
     ],
     "en-US": [
-      "🔧 **Mention Exempt Matching:** Turkish-character nicks (`hiÇ`) added to the exempt list now match incoming messages correctly; messages from exempt users are no longer counted as mentions.",
-      "🅰️ **Letter-Case Protection for Mention Exemptions:** Nicknames added to the mention exempt list are now stored exactly as you typed them; \"hiÇ\" stays \"hiÇ\" instead of being altered. The exemption applies only to that exact nickname.",
-      "🎛️ **Top Bar Button Size, Opacity and Hiding:** The system built for the floating quick buttons in the message screen now also applies to the top bar buttons. Use Settings → Appearance → \"Top Bar Buttons\" to set size (26–52 px), opacity and show/hide each of the 11 buttons individually. Top bar button bodies and icons now resize together.",
-      "📖 **Info Screen Fully Redesigned:** The info screen was reorganised around the app's current feature set; sections for Turkish character support, button customisation and security/network handover were added and duplicated sections merged.",
-      "❓ **Missing Help Screen Definitions:** The IRC Script Pro help screen now includes 8 events (SNOTICE, TOPIC, BAN/UNBAN, INVITE, OPEN/CLOSE, CONNECT/DISCONNECT/ERROR, START, EXIT), 5 identifier groups and 5 command groups with detailed descriptions and copyable examples.",
-      "🔁 **Password Prompt Fixed When Switching Registered Nicknames:** After auto-identifying with HsN, switching to another registered nickname (e.g. Fury) no longer hides the password dialog when NickServ warns you must change it. The previous nickname's password is never sent for the new nickname, and the password is still sent only once.",
-      "🔐 **NickServ Password Now Sent Only Once:** Fixed the password being submitted twice on login (which showed \"Password accepted\" twice); the password is now sent exactly once, whether the app is in the background or foreground.",
-      "🅰️ **AMSG Exempt List Case Preservation:** Exempt channels are now stored exactly as typed; #hiÇ vs #hiç and #TÜRKİYE vs #türkiye are treated as separate channels and matched correctly.",
-      "🔤 **Flawless Turkish Character Support & False Alert Fix:** Fixed Turkish letters appearing as question marks across channels, private chats, and notifications on all IRC servers, and eliminated false disconnect warnings on login.",
-      "🎛️ **Customizable Side Action Buttons (Size, Opacity & Show/Hide):** Long-press any right-side quick button (or visit Settings > Appearance) to resize buttons, adjust transparency, or hide buttons individually or completely.",
-      "📻 **Uninterrupted Radio & Auto-Mute on Phone Calls:** Radio automatically mutes completely during phone calls, ducks volume for notifications, resumes right after calls, and auto-recovers from stream drops without stopping.",
-      "📜 **Enhanced mIRC Remote Script (mSL) Compatibility:** Improved compatibility for desktop mIRC monitoring and admin scripts, including complex regex capture groups, timed variables, and custom @windows.",
-      "🛡️ **Duplicate Nickname Guard (No More Kick Loops):** When the same nickname is used on another device, the two sessions no longer keep kicking each other; a clear message explains the situation.",
-      "🌐 **Clear Server-Side Connection Status Messages:** Replaced cryptic socket error codes with clear messages indicating when an outage is caused by the remote IRC server rather than the app. Fixed the \"no such channel\" error on automated messages sent to Turkish channel names."
+      "👤 **TRSohbet Profiles and Avatars:** TRSohbet profiles, avatars, and styled nicknames are available in the app. Scroll down in a profile to reach the like buttons.",
+      "**Numbered Timers:** Commands like /timer1 and /timer3 now run at the requested interval and appear in the active timer list.",
+      "**Channel List:** Channels appear on separate rows, sorted by user count. Search, change the sort order, and choose which fields to display. Channel topics retain their colors.",
+      "💾 **Restore Without Restarting:** Backups include chat logs and restore without restarting the app.",
+      "🔁 **CTCP VERSION Fixed:** VERSION requests get the proper reply without appearing as chat messages.",
+      "🔔 **Private Message Badge Fixed:** The badge counts only unread private chats you can open from the list.",
+      "🔐 **OPER Password Encoding:** Choose UTF-8 or Windows-1254 to match your server for passwords with Turkish characters."
     ]
   }
 }
