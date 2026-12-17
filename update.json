@@ -1,33 +1,33 @@
 {
-  "min_build_code": 85,
-  "latest_version": "2.2.22",
+  "min_build_code": 87,
+  "latest_version": "2.2.24",
   "store_url": "https://play.google.com/store/apps/details?id=com.moirc.app",
   "release_notes": {
     "tr-TR": [
-      "🎛️ **Mesaj Araç Çubuğu:** Tab artık ilk sırada. Görünüm ayarlarından veya bir araç düğmesine uzun basarak düğmeleri ve mesaj alanını sıralayabilirsiniz.",
-      "▶️ **Yenilikler Rehberi:** Ayarlar → Bilgi’den güncelleme notlarını tekrar açın ve mesaj araç çubuğunu nasıl düzenleyeceğinizi animasyonla izleyin.",
-      "📑 **Kanal Sekmeleri:** Başka bir sunucudayken katıldığınız kanallar da Status’tan sonra, özel ve sistem pencerelerinden önce görünür.",
-      "🔔 **Kanal Uyarıları:** Operatör kayıtları artık hatalı davet uyarısı göstermez veya kanal sekmesi açmaz.",
-      "📡 **İlk Sunucu Bağlantısı:** İlk bağlantı kurulamazsa Status ekranı uyarı verir ve uygulama dakikada bir yeniden dener. Sunucu ancak bağlantı tamamlanınca çevrimiçi görünür.",
-      "🔎 **Script Dosyalarında Arama:** Aliases, Popups, Remote, Users ve Variables sekmelerinde ve tam ekranda, kaydedilmemiş değişiklikler dahil arayın ve eşleşen satıra gidin.",
-      "⏰ **Zamanlayıcı ve Kısayollar:** `-e` zamanlayıcıyı hemen çalıştırır. Renkli özel mesaj kısayolları artık kısayol metnini veya `| halt` ifadesini göndermez.",
-      "📡 **Sunucular:** Geçici bağlantı sorunlarında dakikada bir denenir; 100 deneme de başarısız olursa bildirilir.",
-      "📜 **Remote Script:** $r(), $rand() ile aynı şekilde çalışır. .msg ve .timer gibi noktalı komutlar işlemi yerel çıktı göstermeden yapar.",
-      "🔄 **Yedek Geri Yükleme:** Sunucuya özel Logları Göster seçimi (ör. Sadece özel) Ayarlar ekranına hemen yansır. Geri yüklemeden sonra Kaydet’e dokunmak eski seçimi geri getirmez.",
-      "💾 **Yedekleme:** Yedek almadan önce ayarlarınızı kaydedin. Geri yükleme, yedekteki öğeleri uygular ve dosyada bulunmayan diğer verileri silmez."
+      "🛡️ **Gizlilik ve Verileriniz:** İlk açılışta ve güncellemelerden sonra özel IRC mesajlarını, uygulama izinlerini ve veri haklarını anlatan sade bir açıklama görürsünüz. Otomatik hatırlatmaları kapatabilir veya bildirimi Ayarlar → Bilgi’den tekrar açabilirsiniz.",
+      "🔎 **WHO Sonuçları:** Sorgu sonuçları artık özel sohbetlere düşmez; yanıtı veren sunucunun Status penceresinde görünür.",
+      "📻 **Canlı Radyo:** Yayın kesilir veya uzun süre takılı kalırsa radyo aynı istasyona otomatik yeniden bağlanır. Durdur düğmesi yeniden denemeleri iptal eder.",
+      "✍️ **Tek Satırlı Mesaj Kutusu:** Uzun mesajlar yazarken kutu yana kayar ve imleç görünür kalır. Yapıştırılan metnin satır sonları korunur.",
+      "📷 **Resim ve Ses:** Android’de MoIRC özel sohbetlerinden yeniden resim ve ses kaydı gönderebilirsiniz. Mevcut abonelik ve günlük kota kuralları geçerlidir.",
+      "💬 **Op Teşekkür:** Varsayılan yetki mesajları artık kısa, kalın yazılı ve uygulama imzası olmadan gönderilir.",
+      "📋 **Mesaj Kopyalama:** Uzun basarak veya birden çok mesaj seçerek kopyaladığınız satırlar kanal ve özel sohbetlerde ayrı ayrı gönderilir. Kanal değişince seçim kapanır.",
+      "📝 **Güncelleme Notları:** Kurulu sürüme ait GitHub notları öncelikli gösterilir. Notları Ayarlar → Bilgi’den tekrar açabilirsiniz.",
+      "▶️ **Yenilikler Rehberi:** Güncelleme notlarını rehberi açmadan kapatırsanız rehber otomatik açılır.",
+      "📡 **Bağlantı Yasağı:** Sunucu açıkça yasak bildirdiğinde Status nedeni gösterir ve otomatik denemeler durur.",
+      "🔔 **Rumuz Uyarıları:** Başka kullanıcıların operatör kayıtları artık sizin rumuzunuz için çakışma uyarısı vermez."
     ],
     "en-US": [
-      "🎛️ **Message Toolbar:** Tab is now first. Reorder the message field and buttons under Appearance or by long-pressing a toolbar button.",
-      "▶️ **What’s New Guide:** Reopen release notes in Settings → Info and watch how to rearrange the message toolbar.",
-      "📑 **Channel Tabs:** Channels joined while viewing another server now appear after Status and before system windows and private chats.",
-      "🔔 **Channel Warnings:** Operator logs no longer trigger false invite warnings or open channel tabs.",
-      "📡 **Initial Server Connection:** If the first connection fails, Status shows a warning and the app retries every minute. The server shows as online only after it accepts the connection.",
-      "🔎 **Script File Search:** Search Aliases, Popups, Remote, Users, and Variables, including unsaved edits, and jump to matches in either editor view.",
-      "⏰ **Timers and Shortcuts:** `-e` runs a timer immediately. Colored private-message shortcuts no longer send the original shortcut or `| halt`.",
-      "📡 **Servers:** Temporary connection failures retry one minute apart and report if all 100 retries fail.",
-      "📜 **Remote Scripts:** $r() now works like $rand(). Dot-prefixed commands such as .msg and .timer run without their usual local output.",
-      "🔄 **Backup Restore:** Each server’s Show Logs choice (such as Private only) now appears in Settings immediately. Tapping Save after restoring no longer brings back the old choice.",
-      "💾 **Backups:** Save your settings before creating a backup. Restoring applies items from the backup without deleting other data."
+      "🛡️ **Privacy and Your Data:** A short notice on first launch and after updates explains private IRC messages, app permissions, and data rights. You can turn off reminders or reopen the notice from Settings → Info.",
+      "🔎 **WHO Results:** Query results stay in the responding server’s Status window instead of appearing in private chats.",
+      "📻 **Live Radio:** The radio reconnects to the same station after an interruption or a prolonged stall. Press Stop to cancel retries.",
+      "✍️ **Single-Line Composer:** Long drafts scroll sideways to keep the cursor visible. Pasted line breaks are preserved.",
+      "📷 **Photos and Voice:** Send photos and voice recordings again in MoIRC private chats on Android. Existing subscription and daily limits still apply.",
+      "💬 **Op Thanks:** Default role-change messages are now short, bold, and free of app branding.",
+      "📋 **Copying Messages:** Long-press and multi-select copies send as separate lines in channels and private chats. Switching channels clears the selection.",
+      "📝 **Release Notes:** GitHub notes for the installed version take priority. Reopen them from Settings → Info.",
+      "▶️ **What’s New Guide:** Close the post-update notes without opening the guide and it opens automatically.",
+      "📡 **Connection Bans:** When a server explicitly reports a ban, Status shows the reason and automatic retries stop.",
+      "🔔 **Nickname Warnings:** Operator logs about other users no longer trigger collision warnings for your nickname."
     ]
   }
 }
