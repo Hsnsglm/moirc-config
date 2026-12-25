@@ -1,39 +1,29 @@
 {
-  "min_build_code": 88,
-  "latest_version": "2.2.25",
+  "min_build_code": 90,
+  "latest_version": "2.2.27",
   "store_url": "https://play.google.com/store/apps/details?id=com.moirc.app",
   "release_notes": {
     "tr-TR": [
-      "📻 **Yeni Radyo ve DJ Stüdyosu:** IRC bağlantısı olmadan da kullanılabilen radyo özelliği eklendi. Canlı yayın yapın, DJ profillerinizi ve istasyonlarınızı yönetin.",
-      "📡 **Birden çok istasyona yayın:** Ana yayın sürerken aynı kodekle iki kayıtlı istasyon daha ekleyin. Ek bağlantıları ayrı ayrı kapatabilirsiniz.",
-      "🎵 **Müzik ve Çalma Listeleri:** MP3 arşivinizi yönetin, kendi çalma listelerinizi oluşturun ve yayın sırasında müzikleri kesintisiz şekilde sıraya ekleyin.",
-      "🎚️ **Profesyonel Ses Mikseri:** Müzik, mikrofon, anons ve ses efektlerini bağımsız olarak yönetin. Geçiş sürelerini ve ses seviyelerini canlı yayında ayarlayın.",
-      "🎧 **Ses Efektleri ve Ön Dinleme:** Hazır ses efektlerini kullanın, kendi MP3 ve WAV dosyalarınızı ekleyin, yayın öncesinde dinleyin.",
-      "💾 **Radyo Ayarları ve Yedekleme:** İstasyonlarınızı, DJ profillerinizi, ses ayarlarınızı ve çalma listelerinizi yedekleyin ve geri yükleyin.",
-      "🛡️ **Gizlilik bildirimi:** Düğmeler yan yana, metin alanı daha geniş ve uzun ekranlarda daha fazla içerik görünür.",
-      "⌨️ **@ADMIN komutları:** Yazı kutusu artık `/` ile başlayan komutları kabul eder; düz mesaj göndermez.",
-      "⚙️ **Kullanıcı İşlemleri:** Menüdeki düğmeleri gizleyin, gösterin ve istediğiniz sıraya taşıyın.",
-      "💗 **BizimMekan VIP kalpleri:** Kalp isteğini uygulamadan VIP-Mekan'a gönderin. Gönderme yetkisini sunucu kontrol eder.",
-      "💬 **Özel pencereler:** Script ile kapatılan özel sohbetler artık hemen kapanır ve doğru sunucuda kalır.",
-      "🔋 **Pil uyarısı:** Pil optimizasyonu açıksa uygulamaya döndüğünüzde bağlantı ve bildirimler için hatırlatma gösterilir.",
-      "📱 **Mesaj kutusu:** Daha az dikey alan kullanır; uzun ve çok satırlı mesajları desteklemeye devam eder.",
-      "⚡ **Eylem mesajları:** /me ve /ame mesajlarının gösterimi ve DEBUG kaydı sunucular arasında iyileştirildi."
+      "🔊 **Cihazda dinle:** Hoparlör düğmesi yayın sırasında ANONS ile Durdur arasında sabit kalır.",
+      "🎙️ **Anons müziği:** Yerel dinleme açıkken de müzik, ayarladığınız kısık seviyede yayına gider.",
+      "📂 **Eski yedekler:** Yedek klasörünü seçerek başka telefondan aktardığınız moIRC yedeklerini listeleyin ve geri yükleyin.",
+      "🎧 **Anons dinleme:** Bluetooth ve kablolu kulaklıkla müziği yerel dinleyin. Hoparlör dinlemesi, cihazın yankı engelleme desteğine bağlıdır.",
+      "🎚️ **Mikser:** Hazır efekt sesi %110. Mikrofon yankısı kapalı başlar; açıldığında varsayılan değerler %20 ve 400 ms.",
+      "📌 **Sunucu ekleme:** Yeni kurulumda hazır sunucu yok. Güncellemede kişiselleştirdiğiniz ve kendiniz eklediğiniz sunucular korunur.",
+      "💬 **Özel görüşmeler:** Açma ve kapatma düğmesi ilk dokunuşta güncellenir.",
+      "🎵 **DJ sırası:** Çalma listelerini A–Z sıralayın, parçaları yerel dinleyin ve canlı sıradan kaldırın.",
+      "🎛️ **DJ efektleri:** Efektleri sürükleyerek sıralayın. Kullanılmayan 19 hazır efekt kaldırıldı."
     ],
     "en-US": [
-      "📻 **New Radio & DJ Studio:** A radio broadcasting feature is now available, even without an IRC connection. Manage your stations and DJ profiles and broadcast live.",
-      "📡 **Broadcast to multiple stations:** Add up to two saved stations using the same codec while your main station is live. Disconnect extra stations individually.",
-      "🎵 **Music & Playlists:** Manage your MP3 library, create custom playlists, and queue tracks during broadcasts without interrupting playback.",
-      "🎚️ **Professional Audio Mixer:** Independently control music, microphone, announcements, and sound effects. Adjust audio levels and transitions while broadcasting.",
-      "🎧 **Sound Effects & Preview:** Use built-in sound effects, import your own MP3 and WAV files, and preview clips before playing them on air.",
-      "💾 **Radio Backup & Restore:** Back up and restore your stations, DJ profiles, audio settings, and playlists.",
-      "🛡️ **Privacy Notice:** Side-by-side buttons and a wider reading area make more content visible on screen.",
-      "⌨️ **@ADMIN Commands:** The message box now accepts slash commands without sending them as regular chat messages.",
-      "⚙️ **User Actions:** Show, hide, and reorder menu buttons.",
-      "💗 **BizimMekan VIP Hearts:** Send heart requests to VIP-Mekan directly from the app. The server verifies VIP permissions.",
-      "💬 **Private Windows:** Scripted closures now take effect immediately on the correct server.",
-      "🔋 **Battery Reminder:** When battery optimization is enabled, a reminder appears when you return to the app.",
-      "📱 **Message Box:** Uses less vertical space while retaining support for long and multiline messages.",
-      "⚡ **Action Messages:** Improved /me and /ame message display and DEBUG logging across servers."
+      "🔊 **Listen on device:** The speaker button stays between Announce and Stop while live.",
+      "🎙️ **Music during announcements:** Local monitoring no longer mutes the music in your broadcast. It plays at the reduced level you set.",
+      "📂 **Older backups:** Select a backup folder to list and restore moIRC backups copied from another phone.",
+      "🎧 **Announcement monitoring:** Keep music local on Bluetooth or wired headphones. Speaker monitoring depends on device echo cancellation.",
+      "🎚️ **Mixer:** Effects default to 110%. Mic echo starts off; when enabled, it defaults to 20% and 400 ms.",
+      "📌 **Server setup:** New installs start without preset servers. Upgrades keep your custom and personalized servers.",
+      "💬 **Private chats:** The open or close button updates on the first tap.",
+      "🎵 **DJ queue:** Sort playlists A–Z, preview tracks locally, and remove tracks from the live queue.",
+      "🎛️ **DJ effects:** Drag to reorder effects. Removed 19 unused bundled sounds."
     ]
   }
 }
