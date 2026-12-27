@@ -1,29 +1,27 @@
 {
-  "min_build_code": 90,
-  "latest_version": "2.2.27",
+  "min_build_code": 91,
+  "latest_version": "2.2.28",
   "store_url": "https://play.google.com/store/apps/details?id=com.moirc.app",
   "release_notes": {
     "tr-TR": [
-      "🔊 **Cihazda dinle:** Hoparlör düğmesi yayın sırasında ANONS ile Durdur arasında sabit kalır.",
-      "🎙️ **Anons müziği:** Yerel dinleme açıkken de müzik, ayarladığınız kısık seviyede yayına gider.",
-      "📂 **Eski yedekler:** Yedek klasörünü seçerek başka telefondan aktardığınız moIRC yedeklerini listeleyin ve geri yükleyin.",
-      "🎧 **Anons dinleme:** Bluetooth ve kablolu kulaklıkla müziği yerel dinleyin. Hoparlör dinlemesi, cihazın yankı engelleme desteğine bağlıdır.",
-      "🎚️ **Mikser:** Hazır efekt sesi %110. Mikrofon yankısı kapalı başlar; açıldığında varsayılan değerler %20 ve 400 ms.",
-      "📌 **Sunucu ekleme:** Yeni kurulumda hazır sunucu yok. Güncellemede kişiselleştirdiğiniz ve kendiniz eklediğiniz sunucular korunur.",
-      "💬 **Özel görüşmeler:** Açma ve kapatma düğmesi ilk dokunuşta güncellenir.",
-      "🎵 **DJ sırası:** Çalma listelerini A–Z sıralayın, parçaları yerel dinleyin ve canlı sıradan kaldırın.",
-      "🎛️ **DJ efektleri:** Efektleri sürükleyerek sıralayın. Kullanılmayan 19 hazır efekt kaldırıldı."
+      "📡 **Yayın yönetimi:** Yenilenen yayın ekranı, canlı ayarlar ve ana yayını kesmeden yeni istasyon ekleme desteği.",
+      "🎛️ **DJ stüdyosu ve mikser:** Kontroller yeniden düzenlendi, efekt sıralaması görünür hâle getirildi. Efekt ses seviyesi ve 20 saniyeye kadar parça geçişleri iyileştirildi.",
+      "👆 **Sekme kullanımı:** Sağa veya sola kaydırarak sekmeler arasında geçiş yapabilirsiniz. Yayın kontrolleri sadeleştirildi ve düğmeler yeniden konumlandırıldı.",
+      "🎵 **Parça yönetimi:** Sonraki parçaya geçiş geri sayımı eklendi. Atlanan veya ön dinlemesi yapılamayan parçalar artık belirtiliyor.",
+      "🔊 **Yerel dinleme:** Yayın sekmesine geri getirildi. ANONS sırasında müzik otomatik olarak susturulur ve anons bitince devam eder.",
+      "🎧 **Yayın bilgileri:** Uyumlu SHOUTcast istasyonlarında çalan parçanın adı yayın bilgileriyle birlikte gönderilir.",
+      "📁 **Yedekleme:** Android'in erişim izni verdiği İndirilenler klasöründeki yedekler otomatik olarak listelenir.",
+      "🔌 **Bağlantı ayarları:** Sunucu kurulum ekranı sadeleştirildi ve uygun bağlantılar için yerel OPER zamanlayıcısı eklendi."
     ],
     "en-US": [
-      "🔊 **Listen on device:** The speaker button stays between Announce and Stop while live.",
-      "🎙️ **Music during announcements:** Local monitoring no longer mutes the music in your broadcast. It plays at the reduced level you set.",
-      "📂 **Older backups:** Select a backup folder to list and restore moIRC backups copied from another phone.",
-      "🎧 **Announcement monitoring:** Keep music local on Bluetooth or wired headphones. Speaker monitoring depends on device echo cancellation.",
-      "🎚️ **Mixer:** Effects default to 110%. Mic echo starts off; when enabled, it defaults to 20% and 400 ms.",
-      "📌 **Server setup:** New installs start without preset servers. Upgrades keep your custom and personalized servers.",
-      "💬 **Private chats:** The open or close button updates on the first tap.",
-      "🎵 **DJ queue:** Sort playlists A–Z, preview tracks locally, and remove tracks from the live queue.",
-      "🎛️ **DJ effects:** Drag to reorder effects. Removed 19 unused bundled sounds."
+      "📡 **Broadcast management:** Redesigned broadcast screen, live settings, and the ability to add new stations without interrupting the main stream.",
+      "🎛️ **DJ Studio & Mixer:** Controls have been reorganized and effect order is now visible. Effect volume and track transitions of up to 20 seconds have been improved.",
+      "👆 **Tab navigation:** Swipe left or right to switch between tabs. Broadcast controls have been simplified and buttons repositioned.",
+      "🎵 **Track management:** Added a countdown for the next track. Skipped tracks and tracks that cannot be previewed are now identified.",
+      "🔊 **Local listening:** The control is back on the Broadcast tab. Music automatically mutes during announcements and resumes afterward.",
+      "🎧 **Broadcast information:** Compatible SHOUTcast stations now receive the playing track title alongside the station information.",
+      "📁 **Backups:** Backups in the Downloads folder are automatically listed when Android grants access.",
+      "🔌 **Connection settings:** Simplified server setup and added a local OPER timer for supported connections."
     ]
   }
 }
